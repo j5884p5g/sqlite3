@@ -1,6 +1,6 @@
 module github.com/sqlite3ent/sqlite3/example
 
-go 1.25.0
+go 1.24.0
 
 replace github.com/sqlite3ent/sqlite3 => ../
 
